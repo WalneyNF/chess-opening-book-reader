@@ -1,3 +1,16 @@
+# WMK — Conversor de conhecimento para EVA
+
+Extensão experimental por **Walney Moreira Klein**, preservando os créditos e a licença GPL-3.0 do projeto original.
+
+- [Conversor gráfico ABK / BIN / PGN / ZIP](wmk-converter/README.md)
+- [Instalação Windows](wmk-converter/INSTALAR.bat)
+- [Inicialização](wmk-converter/INICIAR.bat)
+- [Testes automatizados](wmk-converter/test_converter.py)
+
+Exporta datasets de imitação para EVA Chess-Lab-Web, variantes PGN de ABK e livros Polyglot derivados de PGN/ABK. Veja as limitações no manual. O suporte experimental do conversor é separado dos leitores JavaScript originais descritos abaixo.
+
+---
+
 # chess-opening-book-reader
 
 Forked from [chess-tools](https://github.com/johnfontaine/chess-tools), the goal of this project is to provide an easy way to parse opening books of various formats. 
